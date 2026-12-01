@@ -1,0 +1,9 @@
+## Interface: 16001, 120100, 120105
+## Title: Better Fishing Extension: Fishing Loadout
+## Notes: Extension to the Better Fishing Addon to equip a loadout
+## Author: Alluneve
+## Version: 0.0.1
+## X-Curse-Project-ID: 1844462
+## Dependencies: BetterFishing
+
+BetterFishingExtensionFishingLoadout.lua
